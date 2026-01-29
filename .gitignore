@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+*.log
+*.db
+*.sqlite
+postgres-data/
+.vscode/
+.DS_Store
+*.tsv
+build/
+dist/
